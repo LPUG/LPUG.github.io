@@ -4,6 +4,21 @@ body:
 
 Bisherige Präsentationen und Themen.
 
+# 10.11.2026
+# Python 3.15 – was ist neu?
+
+Im Oktober ist Python 3.15 erschienen, und es gibt einiges zu entdecken:
+Lazy Imports können die Startzeit von Programmen deutlich verkürzen. Mit
+`frozendict` und `sentinel` bekommt die Kernsprache zwei neue eingebaute
+Datentypen. Der Sampling-Profiler Tachyon arbeitet praktisch ohne
+Performance-Overhead und macht es damit leichter, Programme gezielt zu
+optimieren. Dazu kommen zahlreiche weitere Verbesserungen,
+die 3.15 für viele Anwendungsfälle interessant machen.
+
+Wir haben uns die Neuerungen gemeinsam angeschaut und uns dazu ausgetauscht.
+Einige hatten Python 3.15 schon ausprobiert und haben von ihren Erfahrungen
+berichtet.
+
 # 13.10.2026
 # Sicher Programmieren lassen – Agenten einsperren, lokale Modelle und Experimente
 ## Mike Müller
